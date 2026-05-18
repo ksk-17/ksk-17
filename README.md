@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Banner / Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Sumanth%20Kumar%20Kotagudem&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=AI%20Researcher%20%7C%20MS%20Artificial%20Intelligence%20%40%20SJSU&descAlignY=58&descColor=a8d8ea" />
+<img width="100%" src="profile_banner.png" />
 
 <!-- Social Badges -->
 
@@ -121,10 +121,7 @@ Exploring new places
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ksk-17&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ksk-17&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-![GitHub Streak](https://streak-stats.demolab.com?user=ksk-17&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=ksk-17&theme=default&hide_border=false)
 
 </div>
 
@@ -145,8 +142,6 @@ matter.**
 &nbsp;
 <a href="https://github.com/ksk-17"><img src="https://img.shields.io/badge/Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=140&section=footer&text=Building%20Intelligence%2C%20One%20Model%20at%20a%20Time&fontSize=20&fontColor=a8d8ea&fontAlignY=65" />
+<br/>
 
 </div>
